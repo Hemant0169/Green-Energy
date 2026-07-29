@@ -6,10 +6,11 @@
 
     <title>Green Energy</title>
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Roboto&display=swap" rel="stylesheet">
+    <!-- Google Fonts: Playfair Display (serif, headings) + Roboto (sans-serif, body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
+    <!-- Font Awesome (icon-font for footer social links) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
     <link rel="stylesheet" href="css/style.css">
@@ -19,7 +20,7 @@
 <!-- NAV -->
 <nav>
     <div class="container nav-container">
-        <h2>GreenEnergy</h2>
+        <h2 class="logo">GreenEnergy</h2>
         <ul>
             <li><a href="#">home</a></li>
             <li><a href="#">about</a></li>
@@ -41,14 +42,15 @@
 <main class="container">
 
     <div class="btn-group">
-        <button id="active-button">Solar</button>
-        <button>Wind</button>
-        <button>Community</button>
+        <button type="button" id="active-button">Solar</button>
+        <button type="button">Wind</button>
+        <button type="button">Community</button>
     </div>
 
+    <!-- First content is hard-coded on page load; JS replaces this on button click -->
     <div id="content">
-        <h1>Solar Energy</h1>
-        <img src="images/Solar.jpg" alt="solar">
+        <h1>Solar Power</h1>
+        <img src="img/solar.jpg" alt="solar panels on rooftop">
         <p>Solar panels let households produce their own clean electricity, lowering energy bills and reducing reliance on fossil fuels through renewable energy.</p>
     </div>
 
@@ -57,12 +59,18 @@
 <!-- FOOTER -->
 <footer>
     <div class="container footer">
-        <i class="fab fa-facebook"></i>
-        <i class="fab fa-linkedin"></i>
-        <i class="fab fa-twitter"></i>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fab fa-facebook" aria-hidden="true"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">
+            <i class="fab fa-twitter" aria-hidden="true"></i>
+        </a>
     </div>
 </footer>
 
-<script src="./js/script.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
